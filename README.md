@@ -117,6 +117,16 @@ The snapshot does not supply a loot database or web lookup. Qwen can discuss gen
 
 After upgrading to this version, close and reopen WoW once so the new `Character.lua` file loads, and restart the bridge. Ordinary questions do not require a reload.
 
+## Forever beta compatibility (0.4.0)
+
+Targets the installed Forever beta 1.60.1.70205 (Interface 16001) and retains original 3.3.5 support (30300). Select the `_classic_beta_` folder when installing. Both the main addon and all 2,048 reply addons need the matching Interface declaration; copying only `WoWLLMChat` is insufficient. Close and reopen the game after installation.
+
+The addon detects available APIs for color textures, addon loading, chat sending and screen resolution. Realm-qualified owner names retain owner priority and character privacy. Modern active talent traits and quest-log data are read when available; separate Legacy talent configurations and unavailable professions are not inferred. The model receives the actual client version rather than assuming Wrath.
+
+Reply loading pauses during combat. Restricted chat and secret character values are skipped; there is no attempt to bypass client restrictions. Automatic public replies remain dependent on the realm's chat permissions. Local answers do not need permission to broadcast. Gold and GearScore remain opt-in.
+
+Compatibility was checked with simulated modern APIs and legacy Lua 5.1. A live Forever + LM Studio test is still required. Future beta builds may change APIs or restrictions. API references: [Blizzard addon-loading declarations](https://github.com/Gethe/wow-ui-source/blob/live/Interface/AddOns/Blizzard_APIDocumentationGenerated/AddOnsDocumentation.lua), [chat declarations](https://github.com/Gethe/wow-ui-source/blob/live/Interface/AddOns/Blizzard_APIDocumentationGenerated/ChatInfoDocumentation.lua), and [Forever client observations](https://github.com/Thunderz96/forever-addon-kit).
+
 ## Commands
 
 | Command | Action |
@@ -148,7 +158,7 @@ Automated tests cover Lua 5.1 transport, owner/guest queue behavior, character s
 
 ## Sharing
 
-Share the source files or the prepared `WoW-LLM-chat-English.zip`. Do not include your local `bridge/config.json`, exchange files, Python caches, test dependencies, or temporary installations, `bridge/bridge.log`, `bridge/.bridge.lock`, or `bridge/ui_settings.json`. The public configuration uses localhost and a generic example game path.
+Share the source files or the prepared `WoW-LLM-chat-3.3.5-CoA-v0.2.zip`. Do not include your local `bridge/config.json`, exchange files, Python caches, test dependencies, or temporary installations, `bridge/bridge.log`, `bridge/.bridge.lock`, or `bridge/ui_settings.json`. The public configuration uses localhost and a generic example game path.
 
 ## References
 

@@ -4,7 +4,7 @@ $wowRoot = (Resolve-Path -LiteralPath $WowDirectory).Path
 if (-not (Test-Path -LiteralPath (Join-Path $wowRoot 'Interface') -PathType Container)) {
     throw 'Select the WoW client folder that contains the Interface folder.'
 }
-if (Get-Process -Name Wow,Ascension -ErrorAction SilentlyContinue) {
+if (Get-Process -Name Wow,WowB,WowClassic,Ascension -ErrorAction SilentlyContinue) {
     throw 'Close WoW before installing. New addon folders are discovered when the game next starts.'
 }
 $addonRoot = Join-Path $wowRoot 'Interface/AddOns'

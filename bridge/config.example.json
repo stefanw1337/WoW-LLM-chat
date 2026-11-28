@@ -1,17 +1,18 @@
 {
-  "wow_directory": "C:/Games/World of Warcraft 3.3.5a",
+  "wow_directory": "C:/",
   "window_titles": [
     "World of Warcraft",
-    "Ascension"
+    "Ascension",
+    "CoA64"
   ],
   "base_url": "http://127.0.0.1:1234/v1",
-  "model": "auto",
+  "model": "qwen3.6-35b-a3b-mtp-pure",
   "channel": "AI",
   "max_tokens": 160,
   "timeout_seconds": 120,
   "history_turns": 4,
   "routes": [],
-  "system_prompt": "Keep answers short, concise, and efficient. Avoid unnecessary jargon. Don't write any code.\nDo not guess\u2014analyze and verify before action.\nFor yes and no answers, there's no need to think a lot, if there is much negative conclusions, it is a no. Only a small chance of yes.",
+  "system_prompt": "Keep answers short, concise, and efficient. Avoid unnecessary jargon. Don't write any code.\nDo not guess\u2014analyze and verify before action.\nOnly answer in two sentences.",
   "share_replies": true,
   "allow_others": true,
   "guest_cooldown_seconds": 300,
